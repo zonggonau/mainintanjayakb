@@ -3,12 +3,12 @@
 export default function PemerintahanPage() {
   const leaders = [
     {
-      name: 'Natalis Tabuni, S.Sos',
+      name: 'Aner Maisini S. Kom., S.H., M. H',
       position: 'Bupati Intan Jaya',
       period: '2024 - 2029',
     },
     {
-      name: 'Apotnalogolik Lokobal, S.Pd',
+      name: 'Elias Igapa S.E',
       position: 'Wakil Bupati Intan Jaya',
       period: '2024 - 2029',
     },
